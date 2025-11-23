@@ -32,7 +32,7 @@
 | **GET** | `/` | Lista todos os arquivos cadastrados de forma ordenada |
 
 ## Visão geral  
-- Projeto ótimo para explorar nova tecnologia, simbolo da minha proatividade e curiosidade. Além de entender mais como o mundo de Cloud funciona na prática com aplicões Backend.
+- Projeto ótimo para explorar uma nova tecnologia. Além de entender mais como o mundo de Cloud funciona na prática com aplicacões Backend.
 - Focado no estudo e aprendizado prático.
 
 <p>
